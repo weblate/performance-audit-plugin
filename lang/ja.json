@@ -16,7 +16,7 @@
         "Metrics_Median_Percent_Documentation": "このパフォーマンス カテゴリでページが達成した全体的な中央値の割合。",
         "Metrics_Median_Seconds": "中央値秒",
         "Metrics_Median_Seconds_Documentation": "このパフォーマンス カテゴリでページにかかった全体の中央値 (秒単位)。",
-        "Metrics_Min_Percent": "最低値 %",
+        "Metrics_Min_Percent": "最小値 %",
         "Metrics_Min_Percent_Documentation": "このパフォーマンスカテゴリで達成されたページの最小パーセント。",
         "Metrics_Min_Seconds": "最低値 秒",
         "Metrics_Min_Seconds_Documentation": "このパフォーマンス カテゴリでページにかかった秒単位の下限。",
